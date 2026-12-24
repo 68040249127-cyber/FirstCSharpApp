@@ -1,2 +1,0 @@
-# FirstCSharpApp
-My first C# 
